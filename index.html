@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./javascript/script.js" defer></script>
+</head>
+<body>
+    <div class="container" id="card">
+        <div class="title">
+            <img src="./assets/icons/weather.png"  alt="Sunny cloud">
+            <h1 id="title">
+                Weather App
+            </h1>
+        </div>
+        <div class="searchbox">
+            <img src="./assets/icons/search_icon_blue.png" alt="Search Icon">
+            <input type="text" class="inp" id="cityname" placeholder="Search city...">
+            <button class="btn" id="searchbtn"><img src="./assets/icons/search.png" id="search_icon">Search</button>
+        </div>
+        <div class="weather" id="weather">
+            <div>
+                <img src="./assets/icons/location.png" alt="Location Icon" id="location_icon">
+                <label name="city" id="location">New Delhi, IN</label>
+            </div>
+            <label name="date-time" id="date-time">Monday, 23 June 2026 02:30 PM</label>
+            <label name="temperature" id="temperature">18°C</label>
+            <label name="weather_condition" id="weather_condition">Partly Cloudy</label>
+            <div class="bottom">
+                <label name="feels_like" id="feels_like">
+                    <img src="./assets/icons/mid_temperature.png" alt="Temperature Icon" width="10px" height="16px">
+                    Feels like 34°C
+                </label>
+                <label name="wind_quality" id="wind_quality">
+                    <img src="./assets/icons/leaf.png" alt="Wind Leaf Icon" width="20px" height="15px">
+                    Good Air</label>
+            </div>
+        </div>
+        <div class="weatherinfo">
+            <div>
+                <img src="./assets/icons/main_temperature.png" alt="Temperature Icon" id="temp_img">
+                <label name="templabel" id="temp_label">Temperature</label>
+                <label name="temp" id="temp">32°C</label>
+                <span class="bar" id="tempbar">.</span>
+            </div>
+            <div>
+                <img src="./assets/icons/humidity.png" alt="Humidity Icon">
+                <label name="humlabel" id="hum_label">Humidity</label>
+                <label name="hum" id="hum">68%</label>
+                <span class="bar" id="humbar"></span>
+            </div>
+            <div>
+                <img src="./assets/icons/wind.png" alt="Wind Icon">
+                <label name="windspeedlabel" id="windspeed_label">Wind Speed</label>
+                <label name="windspeed" id="windspeed">12 km/h</label>
+                <span class="bar" id="windbar"></span>
+            </div>
+            <div>
+                <img src="./assets/icons/pressure.png" alt="Pressure Icon">
+                <label name="pressure_label" id="pressure_label">Pressure</label>
+                <label name="pressure" id="pressure">1008 hPa</label>
+                <span class="bar" id="pressbar"></span>
+            </div>
+        </div>
+        <div class="messagebox"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@7.12.15/dist/sweetalert2.all.min.js "></script>
+</body>
+</html>
